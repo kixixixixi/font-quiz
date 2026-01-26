@@ -1,0 +1,145 @@
+{
+  "sampleText": "Hamburgers",
+  "fonts": [
+    {
+      "name": "Helvetica",
+      "family": "Helvetica, Arial, sans-serif",
+      "category": "sans-serif",
+      "difficulty": "easy",
+      "description": "1957年にスイスで生まれた、世界で最も有名なサンセリフ体。ニュートラルで読みやすく、企業ロゴや標識に多用される。"
+    },
+    {
+      "name": "Arial",
+      "family": "Arial, Helvetica, sans-serif",
+      "category": "sans-serif",
+      "difficulty": "normal",
+      "description": "Microsoftが採用したHelvetica代替フォント。Helveticaと非常に似ているが、文字の終端処理などに違いがある。"
+    },
+    {
+      "name": "Times New Roman",
+      "family": "'Times New Roman', Times, serif",
+      "category": "serif",
+      "difficulty": "easy",
+      "description": "1932年にイギリスのThe Times紙のために作られたセリフ体。長文の可読性が高く、学術論文のデファクトスタンダード。"
+    },
+    {
+      "name": "Georgia",
+      "family": "Georgia, 'Times New Roman', serif",
+      "category": "serif",
+      "difficulty": "easy",
+      "description": "1993年にMicrosoftのために設計された画面表示向けセリフ体。大きなx-heightで画面でも読みやすい。"
+    },
+    {
+      "name": "Verdana",
+      "family": "Verdana, Geneva, sans-serif",
+      "category": "sans-serif",
+      "difficulty": "easy",
+      "description": "Microsoftが画面表示用に開発したサンセリフ体。文字間隔が広く、小さいサイズでも判読しやすい。"
+    },
+    {
+      "name": "Trebuchet MS",
+      "family": "'Trebuchet MS', Helvetica, sans-serif",
+      "category": "sans-serif",
+      "difficulty": "normal",
+      "description": "1996年にMicrosoftのために作られたヒューマニストサンセリフ体。Webフォントとして広く使われた。"
+    },
+    {
+      "name": "Courier New",
+      "family": "'Courier New', Courier, monospace",
+      "category": "monospace",
+      "difficulty": "easy",
+      "description": "タイプライターを模した等幅フォント。プログラミングやコード表示に使われる。"
+    },
+    {
+      "name": "Impact",
+      "family": "Impact, Haettenschweiler, sans-serif",
+      "category": "display",
+      "difficulty": "easy",
+      "description": "1965年に作られた極太のサンセリフ体。見出しやポスターに使われ、インターネットミームでも有名。"
+    },
+    {
+      "name": "Comic Sans MS",
+      "family": "'Comic Sans MS', cursive",
+      "category": "casual",
+      "difficulty": "easy",
+      "description": "1994年にMicrosoftが作成したカジュアルなフォント。賛否両論あるが、ディスレクシアの人には読みやすいとされる。"
+    },
+    {
+      "name": "Palatino",
+      "family": "'Palatino Linotype', Palatino, 'Book Antiqua', serif",
+      "category": "serif",
+      "difficulty": "normal",
+      "description": "1948年にHermann Zapfがデザインしたオールドスタイルセリフ体。優雅で読みやすく、書籍に多用される。"
+    },
+    {
+      "name": "Garamond",
+      "family": "Garamond, 'Times New Roman', serif",
+      "category": "serif",
+      "difficulty": "normal",
+      "description": "16世紀フランスのClaude Garamondに由来するオールドスタイルセリフ体。エレガントで伝統的な印象を与える。"
+    },
+    {
+      "name": "Tahoma",
+      "family": "Tahoma, Verdana, sans-serif",
+      "category": "sans-serif",
+      "difficulty": "normal",
+      "description": "Verdanaと同じデザイナーによる、よりコンパクトなサンセリフ体。Windows UIに広く使用された。"
+    },
+    {
+      "name": "Lucida Console",
+      "family": "'Lucida Console', Monaco, monospace",
+      "category": "monospace",
+      "difficulty": "normal",
+      "description": "Lucidaファミリーの等幅フォント。ターミナルやコードエディタで使用される。"
+    },
+    {
+      "name": "Brush Script MT",
+      "family": "'Brush Script MT', cursive",
+      "category": "script",
+      "difficulty": "easy",
+      "description": "筆で書いたような手書き風フォント。招待状やカジュアルなデザインに使われる。"
+    },
+    {
+      "name": "Century Gothic",
+      "family": "'Century Gothic', sans-serif",
+      "category": "sans-serif",
+      "difficulty": "normal",
+      "description": "1991年にMonotype社が作成した幾何学的サンセリフ体。Futuraに似ているが、より丸みを帯びている。"
+    },
+    {
+      "name": "Futura",
+      "family": "Futura, 'Century Gothic', sans-serif",
+      "category": "sans-serif",
+      "difficulty": "hard",
+      "description": "1927年にPaul Rennerがデザインした幾何学的サンセリフ体。バウハウスの影響を受け、モダンデザインの象徴。"
+    },
+    {
+      "name": "Optima",
+      "family": "Optima, Segoe, sans-serif",
+      "category": "sans-serif",
+      "difficulty": "hard",
+      "description": "1958年にHermann Zapfがデザイン。セリフ体のような優雅さを持つサンセリフ体で、ベトナム戦争戦没者慰霊碑に使用。"
+    },
+    {
+      "name": "Baskerville",
+      "family": "Baskerville, 'Times New Roman', serif",
+      "category": "serif",
+      "difficulty": "hard",
+      "description": "1757年にJohn Baskervilleがデザインしたトランジショナルセリフ体。細い線と太い線のコントラストが特徴。"
+    },
+    {
+      "name": "Bodoni",
+      "family": "'Bodoni MT', Didot, serif",
+      "category": "serif",
+      "difficulty": "hard",
+      "description": "18世紀末にGiambattista Bodoniがデザインしたモダンセリフ体。極端な太細のコントラストが特徴で、ファッション誌に多用。"
+    },
+    {
+      "name": "Didot",
+      "family": "Didot, 'Bodoni MT', serif",
+      "category": "serif",
+      "difficulty": "hard",
+      "description": "18世紀末にフランスのDidot家がデザイン。Bodoniと同様のモダンセリフだが、よりシャープで冷たい印象。"
+    }
+  ]
+}
