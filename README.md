@@ -1,6 +1,23 @@
-# Next.js Static Site Template
+# Font Quiz
 
-Next.js 16 + React 19 + TypeScript を使用した静的サイト生成のテンプレートリポジトリです。GitHub Pages へのデプロイが自動化されています。
+フォントの知識をテストするクイズゲームです。表示されたフォントの名前を当てたり、フォント名からフォントを選んだりして、フォントに関する知識を深めましょう。
+
+## 遊び方
+
+1. ホーム画面でクイズモードと難易度を選択
+2. 出題されるフォントに関する問題に回答
+3. 結果画面でスコアを確認
+
+### クイズモード
+
+- **フォント名 → フォント**: フォント名が表示され、正しいフォントで表示された選択肢を選ぶ
+- **フォント → フォント名**: サンプルテキストがフォントで表示され、そのフォント名を選ぶ
+
+### 難易度
+
+- **Easy**: 初心者向け - 有名なフォントが中心
+- **Normal**: 中級者向け - 様々なフォントが出題
+- **Hard**: 上級者向け - 細かい違いを見分ける問題
 
 ## 技術スタック
 
@@ -10,84 +27,27 @@ Next.js 16 + React 19 + TypeScript を使用した静的サイト生成のテン
 - **ESLint** 9 - Flat Config
 - **Prettier** 3
 
-## このテンプレートの使い方
+## 開発
 
-1. **「Use this template」ボタン**をクリックして新しいリポジトリを作成
-2. リポジトリをクローン
-   ```bash
-   git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-   cd YOUR_REPO
-   ```
-3. 依存関係をインストール
-   ```bash
-   pnpm install
-   ```
-4. 開発サーバーを起動
-   ```bash
-   pnpm dev
-   ```
+### セットアップ
 
-## セットアップ後にやること
+```bash
+# 依存関係をインストール
+pnpm install
 
-### 1. `next.config.js` の修正
-
-`basePath` をリポジトリ名に変更してください：
-
-```js
-basePath: process.env.NODE_ENV === "production" ? "/YOUR_REPO_NAME" : "",
+# 開発サーバーを起動
+pnpm dev
 ```
 
-### 2. `app/layout.tsx` の修正
-
-メタデータとサイト情報を更新してください：
-
-```tsx
-export const metadata: Metadata = {
-  title: "Your Site Title",
-  description: "Your site description",
-}
-```
-
-### 3. GitHub Pages の設定
-
-1. リポジトリの **Settings** → **Pages** へ移動
-2. **Source** を「GitHub Actions」に設定
-
-## ディレクトリ構成
-
-```
-.
-├── app/
-│   ├── layout.tsx      # ルートレイアウト
-│   ├── page.tsx        # ホームページ
-│   └── reset.css       # CSSリセット
-├── .github/
-│   └── workflows/
-│       ├── lint.yml    # リント自動実行
-│       └── deploy.yml  # GitHub Pages 自動デプロイ
-├── next.config.js      # Next.js 設定
-├── tsconfig.json       # TypeScript 設定
-├── eslint.config.mjs   # ESLint 設定
-└── .prettierrc.json    # Prettier 設定
-```
-
-## スクリプト
+### スクリプト
 
 | コマンド | 説明 |
 |---------|------|
 | `pnpm dev` | 開発サーバーを起動 |
-| `pnpm build` | 静的サイトをビルド（`/out` に出力） |
+| `pnpm build` | 静的サイトをビルド |
 | `pnpm lint` | ESLint を実行 |
 | `pnpm format` | Prettier でコードをフォーマット |
 | `pnpm typecheck` | TypeScript の型チェック |
-
-## 機能
-
-- **静的サイト生成** - `next build` で `/out` に HTML を出力
-- **自動デプロイ** - main ブランチへの push で GitHub Pages に自動デプロイ
-- **自動リント** - push 時に ESLint / Prettier チェックを実行
-- **依存関係の自動更新** - Dependabot による週次チェック
-- **エディタ設定** - VS Code での自動フォーマット設定済み
 
 ## ライセンス
 
